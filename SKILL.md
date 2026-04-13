@@ -1,26 +1,15 @@
 ---
 name: key-memory-extractor
-version: 1.2.0
 description: >
   关键记忆提取器 - 从记忆文件中提取关键项目习惯，定时检查并生成摘要。
   自动提取昨天记忆，生成记忆卡片，验证上下文完整性，分析记忆质量。
-  支持每日定时运行，自动清理旧卡片，保留最近 30 张。
+  支持每日定时运行，自动清理旧卡片 (保留 30 张)。
   工程化特性：错误处理 + 日志系统 + 备份机制 + 大文件保护 + 超时控制 + 自动重试 + 断点续传 + 服务守护 + 资源监控 + 健康日志。
   76 项单元测试 100% 通过，代码覆盖率 ~86%。
-author: AI Assistant
-license: MIT
-category: productivity
-tags:
-  - memory
-  - extraction
-  - automation
-  - daily-summary
-  - context-management
-  - productivity
 metadata:
-  repository: https://github.com/caidongyun/keymem
-  homepage: https://github.com/caidongyun/keymem
-  changelog: v1.2.0 - 完整工程化版本
+  openclaw:
+    homepage: https://github.com/caidongyun/keymem
+    repository: https://github.com/caidongyun/keymem
 ---
 
 # Key Memory Extractor - 关键记忆提取器
@@ -29,7 +18,7 @@ metadata:
 
 **触发**: 每日定时 (默认 09:00) 或手动触发
 
----
+<br>
 
 ## 核心能力
 
@@ -54,7 +43,7 @@ metadata:
 - 支持快速恢复上下文
 - 避免重复询问
 
----
+<br>
 
 ## 使用方法
 
@@ -78,7 +67,7 @@ python3 extract_key_memory.py --card
 0 9 * * * cd ~/.openclaw/workspace/skills/key-memory-extractor && python3 extract_key_memory.py --daily
 ```
 
----
+<br>
 
 ## 输出示例
 
@@ -111,7 +100,7 @@ python3 extract_key_memory.py --card
 - 喜欢简洁报告
 ```
 
----
+<br>
 
 ## 配置
 
@@ -133,7 +122,7 @@ limits:
   cleanup_threshold: 35
 ```
 
----
+<br>
 
 ## 工程化特性
 
@@ -177,7 +166,7 @@ limits:
 - 实时告警
 - 自动降级
 
----
+<br>
 
 ## 测试
 
@@ -190,7 +179,7 @@ python3 -m pytest tests/ -v
 # 覆盖率：~86%
 ```
 
----
+<br>
 
 ## 文件结构
 
@@ -221,7 +210,7 @@ key-memory-extractor/
 └── stats/                   # 统计数据
 ```
 
----
+<br>
 
 ## 命令参考
 
@@ -235,7 +224,7 @@ key-memory-extractor/
 | `--analyze` | 分析记忆质量 |
 | `--validate` | 验证上下文完整性 |
 
----
+<br>
 
 ## 环境变量
 
@@ -245,7 +234,7 @@ key-memory-extractor/
 | `KEY_MEMORY_MAX_CARDS` | 最大卡片数 | `30` |
 | `KEY_MEMORY_DAILY_TIME` | 每日运行时间 | `09:00` |
 
----
+<br>
 
 ## 常见问题
 
@@ -261,7 +250,7 @@ A: `~/.openclaw/workspace/memory/YYYY-MM-DD.md`
 ### Q: 如何查看历史分析？
 A: 查看 `~/.openclaw/workspace/memory/memory-analysis.json`
 
----
+<br>
 
 ## 更新日志
 
@@ -289,13 +278,13 @@ A: 查看 `~/.openclaw/workspace/memory/memory-analysis.json`
 - ✅ 质量分析
 - ✅ 卡片生成
 
----
+<br>
 
 ## 许可证
 
 MIT License
 
----
+<br>
 
 ## 支持
 
