@@ -1,0 +1,55 @@
+# Key Memory Extractor - 配置示例文件
+# 复制为 config.yaml 并修改为你的实际路径
+
+# 项目映射 (根据你的实际项目修改)
+projects:
+  - name: "agent-security-skill-scanner"
+    aliases: ["scanner", "v5.8.0", "安全扫描器"]
+    local_path: "~/.openclaw/workspace/agent-security-skill-scanner-master/"
+    gitee: "caidongyun/agent-security-skill-scanner"
+    github: "caidongyun/agent-security-skill-scanner"
+    branch: "master"
+    description: "Agent Security Skill Scanner"
+  
+  - name: "research-orchestrator"
+    aliases: ["ROS", "研究编排系统"]
+    local_path: "~/.openclaw/workspace/ai-work/skills/research-orchestrator/"
+    gitee: null
+    github: null
+    branch: "master"
+    description: "Research Orchestrator System"
+
+# 提取配置
+extraction:
+  keywords:
+    - "完成"
+    - "进行中"
+    - "关键"
+    - "决策"
+    - "习惯"
+    - "偏好"
+  min_occurrences: 3
+
+# 定时任务
+schedule:
+  daily_time: "09:00"
+  timezone: "Asia/Shanghai"
+  enabled: true
+
+# 输出配置
+output:
+  memory_cards_dir: "memory_cards"
+  stats_dir: "stats"
+  format: "markdown"
+
+# 条数限制
+limits:
+  max_cards: 30
+  min_cards: 7
+  cleanup_threshold: 35
+
+# 状态记录
+state:
+  file: "memory/key-memory-state.json"
+  track_runs: true
+  track_cleanup: true
